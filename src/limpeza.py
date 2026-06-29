@@ -75,9 +75,6 @@ dados = dados.reset_index(drop=True)
 
 dados.to_csv("dados/IED_limpo.csv", index=False, encoding="utf-8-sig")
 
-# Se preferir salvar também em Excel, descomente:
-# dados.to_excel("dados/IED_limpo.xlsx", index=False)
-
 # ==========================================================
 # 11. Resumo da limpeza
 # ==========================================================
